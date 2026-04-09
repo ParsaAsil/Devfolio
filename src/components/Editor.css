@@ -1,0 +1,79 @@
+.editor {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px 20px 80px;
+}
+
+.editor-profile-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.editor-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 800;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.editor-profile-name {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.editor-profile-title {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.editor-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 16px;
+}
+
+.editor-full-width {
+  grid-column: 1 / -1;
+}
+
+.editor-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.editor-add-row {
+  display: flex;
+  gap: 6px;
+}
+
+.editor-footer-card {
+  border: 1px dashed var(--border);
+  background: transparent;
+  box-shadow: none;
+}
+
+.editor-footer-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  .editor-grid {
+    grid-template-columns: 1fr;
+  }
+  .editor {
+    padding: 16px 12px 60px;
+  }
+}

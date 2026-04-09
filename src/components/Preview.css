@@ -1,0 +1,374 @@
+/* ─── Preview Wrapper ─── */
+.preview-wrapper {
+  padding: 24px 20px 80px;
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.preview-container {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border);
+}
+
+/* ─── Shared Preview Styles ─── */
+.preview-page {
+  background: #ffffff;
+  color: #1a1a1a;
+  font-family: 'Outfit', sans-serif;
+  padding: 44px 40px;
+  min-height: 600px;
+}
+
+.preview-section {
+  margin-bottom: 26px;
+}
+
+.preview-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+  font-size: 12.5px;
+  color: #6b6966;
+}
+
+.preview-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.preview-text {
+  font-size: 13.5px;
+  color: #555;
+  line-height: 1.7;
+  margin-top: 4px;
+  margin-bottom: 0;
+}
+
+.preview-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.preview-skill-badge {
+  padding: 4px 12px;
+  background: #eeecf9;
+  color: #5e50d8;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.preview-skills--small .preview-skill-badge {
+  padding: 2px 8px;
+  font-size: 11px;
+}
+
+.preview-entry {
+  margin-bottom: 18px;
+  padding-left: 16px;
+  border-left: 3px solid #eeecf9;
+}
+
+.preview-entry-title {
+  font-weight: 700;
+  font-size: 14px;
+  color: #1a1a1a;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.preview-entry-sub {
+  font-size: 13px;
+  color: #5e50d8;
+  font-weight: 500;
+  margin-top: 1px;
+}
+
+.preview-entry-period {
+  color: #999;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.preview-link-icon {
+  color: #5e50d8;
+  display: inline-flex;
+}
+
+.preview-footer {
+  text-align: center;
+  font-size: 10px;
+  color: #ccc;
+  margin-top: 36px;
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: 0.05em;
+}
+
+/* ═══════════════════════════════════════
+   MODERN TEMPLATE
+   ═══════════════════════════════════════ */
+.modern-header {
+  margin-bottom: 30px;
+  padding-bottom: 22px;
+  border-bottom: 2px solid #5e50d8;
+}
+
+.modern-name {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  margin: 0;
+  color: #1a1a1a;
+}
+
+.modern-title {
+  font-size: 16px;
+  color: #5e50d8;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.preview-heading {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: #5e50d8;
+  margin-bottom: 12px;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* ═══════════════════════════════════════
+   MINIMAL TEMPLATE
+   ═══════════════════════════════════════ */
+.preview-minimal {
+  font-family: 'Source Serif 4', serif;
+  padding: 48px 44px;
+}
+
+.minimal-header {
+  margin-bottom: 28px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #ddd;
+}
+
+.minimal-name {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+  color: #1a1a1a;
+  font-family: 'Source Serif 4', serif;
+}
+
+.minimal-title {
+  font-size: 15px;
+  color: #666;
+  margin-top: 4px;
+}
+
+.minimal-heading {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #999;
+  margin-bottom: 14px;
+  font-family: 'Outfit', sans-serif;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #eee;
+}
+
+.minimal-entry {
+  margin-bottom: 16px;
+}
+
+.minimal-entry-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.minimal-entry-title {
+  font-weight: 700;
+  font-size: 14px;
+  color: #1a1a1a;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.minimal-entry-period {
+  font-size: 12px;
+  color: #999;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.minimal-entry-company {
+  font-size: 13px;
+  color: #666;
+  margin-top: 1px;
+}
+
+.preview-minimal .preview-contact {
+  font-family: 'Outfit', sans-serif;
+}
+
+.preview-minimal .preview-skill-badge {
+  background: #f4f4f0;
+  color: #555;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* ═══════════════════════════════════════
+   BOLD TEMPLATE
+   ═══════════════════════════════════════ */
+.preview-bold {
+  background: #0d0d12;
+  color: #e8e8f0;
+  padding: 44px 40px;
+}
+
+.bold-header {
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 3px solid #7c6cf0;
+}
+
+.bold-name {
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  margin: 0;
+  color: #fff;
+  background: linear-gradient(135deg, #fff, #c4bcff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bold-title {
+  font-size: 16px;
+  color: #7c6cf0;
+  font-weight: 700;
+  margin-top: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+}
+
+.bold-heading {
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #7c6cf0;
+  margin-bottom: 16px;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.preview-bold .preview-contact {
+  color: #8888a8;
+}
+
+.preview-bold .preview-text {
+  color: #9090b0;
+}
+
+.preview-bold .preview-skill-badge {
+  background: #1c1c30;
+  color: #b0a8f8;
+}
+
+.preview-bold .preview-entry {
+  border-left-color: #2a2a44;
+}
+
+.bold-entry {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.bold-entry-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #7c6cf0;
+  margin-top: 5px;
+  flex-shrink: 0;
+  box-shadow: 0 0 8px rgba(124, 108, 240, 0.4);
+}
+
+.bold-entry-content { flex: 1; }
+
+.bold-entry-title {
+  font-weight: 700;
+  font-size: 15px;
+  color: #e8e8f0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bold-entry-sub {
+  font-size: 13px;
+  color: #7c6cf0;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.bold-projects-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.bold-project-card {
+  padding: 16px;
+  background: #16162a;
+  border-radius: 10px;
+  border: 1px solid #252540;
+}
+
+.preview-bold .preview-footer {
+  color: #333;
+}
+
+.preview-bold .preview-link-icon {
+  color: #7c6cf0;
+}
+
+.bold-skills .preview-skill-badge {
+  background: rgba(124, 108, 240, 0.15);
+  color: #b0a8f8;
+  border: 1px solid rgba(124, 108, 240, 0.2);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 600px) {
+  .preview-page {
+    padding: 28px 20px;
+  }
+  .modern-name, .bold-name {
+    font-size: 24px;
+  }
+  .bold-projects-grid {
+    grid-template-columns: 1fr;
+  }
+  .preview-wrapper {
+    padding: 16px 10px 60px;
+  }
+  .minimal-entry-row {
+    flex-direction: column;
+    gap: 0;
+  }
+}
